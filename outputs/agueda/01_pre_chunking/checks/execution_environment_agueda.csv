@@ -1,5 +1,5 @@
 ﻿component,version
-run_date,2026-10-30T18:46:58
+run_date,2026-12-21T23:20:31
 python,3.13.7
 system,Windows-11-10.0.26300-SP0
 embedding_model,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2

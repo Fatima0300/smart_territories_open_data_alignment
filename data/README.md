@@ -10,14 +10,16 @@ files, check and document the conditions applicable to each record.
 
 `agueda_tabela_mae_datasets.csv` has 176 records and is read by the three
 notebooks in `notebooks/agueda/`. Here too, metadata are analysed, with
-the same four anchor versions. The origin and the reuse conditions of the
-Águeda snapshot must be documented from its metadata and from the collection
-source before external publication.
+the same four anchor versions. The records come from the CKAN API of the
+Águeda Open Data Portal (`dadosabertos.cm-agueda.pt`); unlike the Porto table,
+this snapshot has no export-date column. Its `license_id` column contains 137
+`cc-by`, 36 `cc-zero` and 3 `cc-by-sa` values. When redistributing the snapshot
+or derived files, check and document the conditions applicable to each record.
 
 The four anchor versions have six dimensions each. `texto_base.csv` is
 in Windows-1252, with the separator `;`, and is read with that encoding (cp1252),
-so that the «€» and «‰» symbols of the original anchors are preserved; the other four CSV files used for Porto
-are in UTF-8. According to information provided by the supervision, the base text
+so that the «€» and «‰» symbols of the original anchors are preserved; the other CSV files
+in this folder are in UTF-8. According to information provided by the supervision, the base text
 comes from the document of the [Estratégia Nacional de Territórios Inteligentes
 (ENTI)](https://digital.gov.pt/documentos/estrategia-nacional-de-territorios-inteligentes)
 (National Strategy for Smart Territories).
@@ -34,8 +36,8 @@ model as control characters. `temperature`, `top_p` and the seed were not
 fixed, so a new call may not reproduce the same texts: the
 analysis is reproducible from the versions preserved in these CSV files, whose
 hashes below pin the inputs used, but the generation step is not fully
-reproducible. The identification of the specific edition of the ENTI document and of the
-source passages remains to be confirmed.
+reproducible. The specific edition of the ENTI document and the source passages of each
+dimension are not recorded in this repository.
 
 The files keep their original Portuguese names and content (Portuguese metadata
 and anchor texts); they were not translated.

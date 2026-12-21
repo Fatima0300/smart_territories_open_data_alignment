@@ -160,6 +160,11 @@ def export_master_table(output_file: Path, page_size=25, pause=0.3) -> pd.DataFr
             break
         rows.extend(package_to_row(pkg) for pkg in packages)
         start += page_size
+        # Stop at the total reported by the portal, so that a server that ignores
+        # `start` (returning the same page again) cannot cause an endless loop.
+        total = result.get("count")
+        if total is not None and start >= total:
+            break
         time.sleep(pause)  # "gentle" on the server
 
     df = pd.DataFrame(rows)

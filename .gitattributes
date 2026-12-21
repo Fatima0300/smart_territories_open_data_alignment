@@ -1,0 +1,6 @@
+# Keep the analysis inputs byte-for-byte identical on every system (no line-ending
+# conversion), so that their SHA-256 hashes match data/README.md and the run manifests.
+data/*.csv -text
+
+# The SHA-256 of this helper is recorded in every run manifest: always LF.
+scripts/reproducibility.py text eol=lf

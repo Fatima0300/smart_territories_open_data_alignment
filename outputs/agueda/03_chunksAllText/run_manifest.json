@@ -1,6 +1,6 @@
 {
   "experiment": "128_segmented_main",
-  "generated_utc": "2026-10-30T18:54:55.274549+00:00",
+  "generated_utc": "2026-12-21T23:28:44.287064+00:00",
   "inputs_sha256": {
     "agueda_tabela_mae_datasets.csv": "025aef4bab24645d7150b3e65732ef21f0b6501e3dfd0f50c2d78ae75a7bb94b",
     "texto_base.csv": "ccd9b11e367b07c47212b64c5bc04cd6dca9df3c6da35bc4b6d8290a7ad4b29b",
@@ -8,8 +8,8 @@
     "ancoras_v2_100_palavras.csv": "3a8b1fae634e98577b8b65845adecfd8517d9a81b21cdc38009d7b0b3e864048",
     "ancoras_v3_150_palavras.csv": "8f2c8c3127e4f34183af5526e7f085ad7a1854fb0897736d26a301a1435066b0"
   },
-  "excel_sha256": "09f106a36b58a521be6198bfafda522f53147cb69e775d62bd390677544ed2a5",
-  "notebook_sources_sha256": "c42cbe35fc45d4e48a2e517e1a854d9e9d4658626b0e08559e0f765471ae8055",
+  "excel_sha256": "bb6ab4c8b4bf8cd7dc8751cadd4b74596d602275543881617b50c50f94807e41",
+  "notebook_sources_sha256": "10c64b3692df2d89a6a2ecc15b25260e454c189e1829a1148d7f75f2bd56e43a",
   "helper_sha256": "654e32086a1af022a6f285f2568006a8022c18f1ed9e717c4c4cda8785a5c460",
   "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
   "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
