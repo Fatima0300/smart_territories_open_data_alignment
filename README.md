@@ -14,9 +14,9 @@ Municipal open data portals publish part of the information produced by local au
 
 **Main findings.** The correspondences are relative and depend on the method and on the wording of the anchors. Mobility is the only dimension always among the two most frequently assigned, in both municipalities and all configurations. Agreement between the two methods is limited (Cohen's kappa 0.044–0.427, among records classified by both), and with embeddings more than 60% of the datasets change their predominant dimension across the four anchor versions. Clustering reflects document series and cataloguing practices more than the dimensions. The results support reading each dataset as an alignment profile, which may relate to several dimensions, rather than as a single class. Without a human-annotated reference, they describe the thematic visibility of the two catalogues, not the accuracy of the assignments.
 
-![Post-argmax states by anchor version and method, Porto](outputs/porto/03_chunksAllText/dissertation_figures/figure_4_7_b_post_argmax_states.png)
+![Distribution of the Porto datasets by dimension and anchor version, embeddings](outputs/porto/03_chunksAllText/dissertation_figures/figure_4_3_a_distribution_embeddings.png)
 
-*Share of Porto datasets in each post-argmax state (single label, multi-label candidate, transversal candidate, indeterminate), by anchor version and method.*
+*Share of the Porto datasets assigned to each dimension with embeddings, for the four versions of the anchors. The same catalogue shows a different thematic profile depending on how the dimensions are worded, while Smart Mobility remains among the two most frequent dimensions in every version.*
 
 **Tools:** Python, pandas, scikit-learn, sentence-transformers, spaCy, matplotlib/seaborn, Jupyter; conda for the environment; OpenAI API for the generation of the anchor reformulations.
 
